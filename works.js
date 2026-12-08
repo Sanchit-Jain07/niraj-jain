@@ -32,7 +32,7 @@ window.WORKS = [
   { id: "karman-ki-gati-nyari", year: 2010, title: "Karman ki Gati Nyari" },
   { id: "azadi-ki-dulhan", year: null, title: "Azadi ki dulhan" },
   { id: "ahimsa-ke-agradoot", year: null, title: "Ahimsa ke Agradoot" },
-  { id: "bhagon-ka-bhoogol", year: null, title: "Bhagon ka bhoogol" },
+  { id: "bhavon-ka-bhoogol", year: null, title: "Bhagon ka bhoogol" },
   { id: "chittor-darshan", year: 1980, title: "Chittor Darshan", note: "Also listed as Chittod Darshan, 1980" },
   { id: "navagarh", year: null, title: "Navagarh" },
   { id: "dharmasthal", year: null, title: "Dharmasthal" },
