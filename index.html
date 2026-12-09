@@ -7,79 +7,82 @@
 <meta name="description" content="Pandit Niraj Jain, Indian Jainism scholar, poet and archaeologist, and a library of his works.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Serif+Devanagari:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 
 <header class="nav">
-  <a class="brand" href="#top">Niraj Jain</a>
+  <button id="langToggle" class="lang" type="button" aria-label="Switch language / भाषा बदलें">
+    <span data-l="en">EN</span><span data-l="hi">हिन्दी</span>
+  </button>
+  <a class="brand" href="#top" data-i18n="brand">Niraj Jain</a>
   <nav>
-    <a href="#life">Life</a>
-    <a href="#popular">Works</a>
-    <a href="#family">Family</a>
+    <a href="#life" data-i18n="nav.life">Life</a>
+    <a href="#popular" data-i18n="nav.works">Works</a>
+    <a href="#family" data-i18n="nav.family">Family</a>
   </nav>
 </header>
 
 <main id="top">
   <section class="hero">
     <div class="hero-text">
-      <p class="eyebrow">Jain scholar · Poet · Archaeologist</p>
-      <h1>Pandit<br>Niraj Jain</h1>
-      <p class="lead">A self-taught scholar whose work on Jain studies spanned nearly sixty years: iconography, archaeology, Karma, Ahimsa and Anekanta, and an unusual command of Urdu poetry.</p>
+      <p class="eyebrow" data-i18n="eyebrow">Jain scholar · Poet · Archaeologist</p>
+      <h1 data-i18n="h1">Pandit<br>Niraj Jain</h1>
+      <p class="lead" data-i18n="lead">A self-taught scholar whose work on Jain studies spanned nearly sixty years: iconography, archaeology, Karma, Ahimsa and Anekanta, and an unusual command of Urdu poetry.</p>
       <dl class="facts">
-        <div><dt>Born</dt><dd>31 October 1926<br><span>Rithi, Katni, Madhya Pradesh</span></dd></div>
-        <div><dt>Passed away</dt><dd>26 March 2013<br><span>Satna, Madhya Pradesh</span></dd></div>
-        <div><dt>Teacher</dt><dd>Ganeshprasad Varni</dd></div>
-        <div><dt>Notable work</dt><dd>Gommatesh Gatha</dd></div>
+        <div><dt data-i18n="f.born">Born</dt><dd data-i18n="f.born.v">31 October 1926<br><span>Rithi, Katni, Madhya Pradesh</span></dd></div>
+        <div><dt data-i18n="f.pass">Passed away</dt><dd data-i18n="f.pass.v">26 March 2013<br><span>Satna, Madhya Pradesh</span></dd></div>
+        <div><dt data-i18n="f.teacher">Teacher</dt><dd data-i18n="f.teacher.v">Ganeshprasad Varni</dd></div>
+        <div><dt data-i18n="f.notable">Notable work</dt><dd data-i18n="f.notable.v">Gommatesh Gatha</dd></div>
       </dl>
-      <a class="btn" href="#works">Browse the works</a>
+      <a class="btn" href="#works" data-i18n="btn">Browse the works</a>
     </div>
     <figure class="portrait">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/Late_Shri_Niraj_Jain_Satna.jpg" alt="Portrait of Pandit Niraj Jain" onerror="this.parentElement.classList.add('noimg')">
-      <figcaption>Late Shri Niraj Jain, Satna · Wikimedia Commons</figcaption>
+      <img src="images/niraj-jain.jpg" alt="Portrait of Pandit Niraj Jain" data-i18n-alt="alt" onerror="this.parentElement.classList.add('noimg')">
+      <figcaption data-i18n="cap">Late Shri Niraj Jain, Satna</figcaption>
     </figure>
   </section>
 
   <section id="life" class="wrap">
-    <h2>Life</h2>
+    <h2 data-i18n="life.h">Life</h2>
     <div class="cols">
-      <p>Niraj Jain was born at Rithi, where his father, Singhai Lakshmandas, was an associate and follower of Ganeshprasad Varni. Largely self-taught, he kept studying throughout his life while struggling with the day-to-day running of a printing press, and earned his bachelor's degree at the age of 45, together with his youngest son.</p>
-      <p>Inspired by Ganeshprasad Varni, he sometimes accompanied him, recorded his lectures, and eventually wrote the final chapter of <em>Meri Jivan Gatha, Part II</em>, Varni's autobiography.</p>
-      <p>He specialised in Jain archaeology and history, the theory of Karma, Ahimsa and Anekanta. He was a proponent of harmony among Jains of different traditions, although he frequently engaged in theological debate. He took a keen interest in studying religion from new perspectives, in Hindi and Urdu poetry, and in journalism.</p>
-      <p>He travelled extensively in India, north and south, and abroad to deliver religious discourses. He visited European countries in 1975 to spread the message of non-violence on the 2500th anniversary of the Nirvana of Bhagwan Mahavira, and later visited many Jain centres in North America for lectures and workshops.</p>
-      <p>He wrote extensively on ancient Indian history, art and archaeology. His documentation and study of ancient monuments and idols have been widely used by scholars, and he was an expert on Indian iconography in general and Jain art in particular.</p>
-      <p>He was a proponent of preserving the historical character of ancient temples, lectured on the Ramayana, and was a well-known orator on Jain and Hindu philosophy. He was associated with national committees on Jainism, including the Shree Digambar Jain Mahasabha, the Akhil Bhartiya Vidwat Parishad and the Shravanbelgola Managing Committee.</p>
+      <p data-i18n="life.1">Niraj Jain was born at Rithi, where his father, Singhai Lakshmandas, was an associate and follower of Ganeshprasad Varni. Largely self-taught, he kept studying throughout his life while struggling with the day-to-day running of a printing press, and earned his bachelor's degree at the age of 45, together with his youngest son.</p>
+      <p data-i18n="life.2">Inspired by Ganeshprasad Varni, he sometimes accompanied him, recorded his lectures, and eventually wrote the final chapter of <em>Meri Jivan Gatha, Part II</em>, Varni's autobiography.</p>
+      <p data-i18n="life.3">He specialised in Jain archaeology and history, the theory of Karma, Ahimsa and Anekanta. He was a proponent of harmony among Jains of different traditions, although he frequently engaged in theological debate. He took a keen interest in studying religion from new perspectives, in Hindi and Urdu poetry, and in journalism.</p>
+      <p data-i18n="life.4">He travelled extensively in India, north and south, and abroad to deliver religious discourses. He visited European countries in 1975 to spread the message of non-violence on the 2500th anniversary of the Nirvana of Bhagwan Mahavira, and later visited many Jain centres in North America for lectures and workshops.</p>
+      <p data-i18n="life.5">He wrote extensively on ancient Indian history, art and archaeology. His documentation and study of ancient monuments and idols have been widely used by scholars, and he was an expert on Indian iconography in general and Jain art in particular.</p>
+      <p data-i18n="life.6">He was a proponent of preserving the historical character of ancient temples, lectured on the Ramayana, and was a well-known orator on Jain and Hindu philosophy. He was associated with national committees on Jainism, including the Shree Digambar Jain Mahasabha, the Akhil Bhartiya Vidwat Parishad and the Shravanbelgola Managing Committee.</p>
     </div>
   </section>
 
   <section id="highlights" class="band">
     <div class="wrap">
-      <h2>Highlights</h2>
+      <h2 data-i18n="hl.h">Highlights</h2>
       <ol class="timeline">
-        <li><b>Recognition</b><span>The article's citations refer to the Sahu Shri Ashok Jain Smriti Puraskar, the “Sahu Ashok Jain Memory Award of Rs. one lac”, given to Niraj Jain.</span></li>
-        <li><b>1964</b><span>Published “Kundalpur” in <em>Anekanta</em> (April 1964, p. 43), the article cited for his identification of the Bade Baba image.</span></li>
-        <li><b>1975</b><span>Visited European countries for the 2500th Nirvana anniversary of Mahavira.</span></li>
-        <li><b>1997</b><span>Attended the JAINA convention in Toronto.</span></li>
-        <li><b>1999</b><span>Attended the JAINA convention in Philadelphia and took part in the World Parliament of Religions in Cape Town (South Africa).</span></li>
-        <li><b>Kundalpur</b><span>Described as the first scholar to identify the Bade Baba image at Kundalpur as Lord Rishabh, from the hair and from images of Chakreshvari devi and Gomukha Yaksha.</span></li>
-        <li><b>Writing</b><span>More than two dozen books on religious and spiritual topics, and more than a hundred articles in magazines and papers.</span></li>
-        <li><b>Ramayana</b><span>His lectures on the Ramayana are cited in M. Veerappa Moily's <em>Shri Ramayana Mahanveshanam</em>, Vol. 2 (Rajkamal Prakashan, 2008).</span></li>
-        <li><b>Bharhut</b><span>Cited in <em>Bharhut Stupa Gatha</em> (Hindi), ed. Ramnarayan Singh Rana, Satna, 2007, pp. 51–52.</span></li>
+        <li><b data-i18n="hl.1.b">Recognition</b><span data-i18n="hl.1">The article's citations refer to the Sahu Shri Ashok Jain Smriti Puraskar, the “Sahu Ashok Jain Memory Award of Rs. one lac”, given to Niraj Jain.</span></li>
+        <li><b>1964</b><span data-i18n="hl.2">Published “Kundalpur” in <em>Anekanta</em> (April 1964, p. 43), the article cited for his identification of the Bade Baba image.</span></li>
+        <li><b>1975</b><span data-i18n="hl.3">Visited European countries for the 2500th Nirvana anniversary of Mahavira.</span></li>
+        <li><b>1997</b><span data-i18n="hl.4">Attended the JAINA convention in Toronto.</span></li>
+        <li><b>1999</b><span data-i18n="hl.5">Attended the JAINA convention in Philadelphia and took part in the World Parliament of Religions in Cape Town (South Africa).</span></li>
+        <li><b data-i18n="hl.6.b">Kundalpur</b><span data-i18n="hl.6">Described as the first scholar to identify the Bade Baba image at Kundalpur as Lord Rishabh, from the hair and from images of Chakreshvari devi and Gomukha Yaksha.</span></li>
+        <li><b data-i18n="hl.7.b">Writing</b><span data-i18n="hl.7">More than two dozen books on religious and spiritual topics, and more than a hundred articles in magazines and papers.</span></li>
+        <li><b data-i18n="hl.8.b">Ramayana</b><span data-i18n="hl.8">His lectures on the Ramayana are cited in M. Veerappa Moily's <em>Shri Ramayana Mahanveshanam</em>, Vol. 2 (Rajkamal Prakashan, 2008).</span></li>
+        <li><b data-i18n="hl.9.b">Bharhut</b><span data-i18n="hl.9">Cited in <em>Bharhut Stupa Gatha</em> (Hindi), ed. Ramnarayan Singh Rana, Satna, 2007, pp. 51–52.</span></li>
       </ol>
     </div>
   </section>
 
   <section id="popular" class="wrap">
-    <h2>Popular works</h2>
-    <p class="sub">Some of the most widely read titles.</p>
+    <h2 data-i18n="pop.h">Popular works</h2>
+    <p class="sub" data-i18n="pop.sub">Some of the most widely read titles.</p>
     <div id="featured" class="cards"></div>
   </section>
 
   <section id="works" class="band">
     <div class="wrap">
-      <h2>All works</h2>
-      <p class="sub">Authored, co-authored and edited titles. Works with a <span class="chip chip-on">Read</span> button link to a Google Drive copy.</p>
+      <h2 data-i18n="all.h">All works</h2>
+      <p class="sub" data-i18n="all.sub">Authored, co-authored and edited titles. Titles in <span class="legend">saffron</span> link to a PDF copy on Google Drive.</p>
       <div class="tools">
         <span id="count" class="count"></span>
       </div>
@@ -89,60 +92,26 @@
   </section>
 
   <section id="family" class="wrap">
-    <h2>Family</h2>
+    <h2 data-i18n="fam.h">Family</h2>
     <div class="cols two">
       <article class="card plain">
-        <h3>Sumitra Bai <small>1928–2002</small></h3>
-        <p>His sister. Earned the Sahityaratna and Vidyalankar degrees and headed the Jain Mahilashram in Sagar. She took diksha in 1964 and was named Aryika Vishuddhmati Mataji, and took sallekhana in 2002 at Nandanwan, Dhariyavad (Rajasthan).</p>
-        <p><b>Works:</b> <em>Samadhi Deepak</em>, <em>Shraman Charya</em>, <em>Nirwan Kalyanak &amp; Diwali Pujan Vidhi</em>, <em>Shravak Suman Sanchay</em>, <em>Trilokasara</em> and <em>Ashtottara-shatanama-stotram</em>.</p>
+        <h3 data-i18n="fam.1.h">Sumitra Bai <small>1928–2002</small></h3>
+        <p data-i18n="fam.1.p">His sister. Earned the Sahityaratna and Vidyalankar degrees and headed the Jain Mahilashram in Sagar. She took diksha in 1964 and was named Aryika Vishuddhmati Mataji, and took sallekhana in 2002 at Nandanwan, Dhariyavad (Rajasthan).</p>
+        <p data-i18n="fam.1.w"><b>Works:</b> <em>Samadhi Deepak</em>, <em>Shraman Charya</em>, <em>Nirwan Kalyanak &amp; Diwali Pujan Vidhi</em>, <em>Shravak Suman Sanchay</em>, <em>Trilokasara</em> and <em>Ashtottara-shatanama-stotram</em>.</p>
       </article>
       <article class="card plain">
-        <h3>Pandit Nirmal Jain</h3>
-        <p>His younger brother: poet, author and Jain scholar, active in promoting vegetarianism and ahimsa. He passed away in 2020, aged 88.</p>
+        <h3 data-i18n="fam.2.h">Pandit Nirmal Jain</h3>
+        <p data-i18n="fam.2.p">His younger brother: poet, author and Jain scholar, active in promoting vegetarianism and ahimsa. He passed away in 2020, aged 88.</p>
       </article>
     </div>
   </section>
 
-  <section id="sources" class="band">
-    <div class="wrap">
-      <h2>Sources &amp; references</h2>
-      <p class="sub">The references cited by the Wikipedia article. Several are in Hindi and some are archived or may no longer be online.</p>
-      <ol class="refs">
-        <li>“Sahu Shri Ashok Jain Smriti Puraskar to Neeraj Jain”, Hindi citation (archived 4 May 2019; the cited page does not appear to match the claim).</li>
-        <li>“Sahu Ashok Jain Memory Award of Rs. one lac”, Jain Samachar group message (archived).</li>
-        <li><a href="http://navbharattimes.indiatimes.com/delhi/other-news-delhi/--/articleshow/10464797.cms" target="_blank" rel="noopener">“Gyan aur daan se milne wali kirti sthayi hoti hai”</a>, Navbharat Times (Hindi).</li>
-        <li>Shreyans Prasad Jain, <a href="http://pustak.org/bs/home.php?bookid=1206" target="_blank" rel="noopener">“Urdu Shayari Meri Pasand”</a>, pustak.org (archived 14 August 2010).</li>
-        <li>“Sahi trustee ko saunpein kaman”, Indore, peoplessamachar.co.in (Hindi).</li>
-        <li>Moily, M. Veerappa (2008). <a href="https://books.google.com/books?id=PtEnWSTK6PQC" target="_blank" rel="noopener"><em>Shri Ramayana Mahanveshanam</em>, Vol. 2</a>. Rajkamal Prakashan. ISBN 978-81-267-1679-1.</li>
-        <li><a href="http://archives.digitaltoday.in/indiatoday/20001211/heritage.html" target="_blank" rel="noopener">“A Digambar monk's rebuilding mission divides Jains”</a>, India Today (11 December 2000).</li>
-        <li><a href="http://www.jainsamaj.org/magazines/ahimsatimesshow.php?id=65" target="_blank" rel="noopener">“Renowned Jain scholar and archeologist Shri Niraj Jain to deliver talks at London”</a>, jainsamaj.org.</li>
-        <li>Ravindra K. Jain (1999). <em>The Universe as Audience: Metaphor and Community among the Jains of North India</em>. Indian Institute of Advanced Study.</li>
-        <li><a href="http://www.jainsamaj.org/rpg_site/literature2.php?id=3384&amp;cat=41" target="_blank" rel="noopener">Entry on jainsamaj.org</a> (retrieved 10 July 2013), cited for Sumitra Bai's works.</li>
-        <li><a href="http://www.jainworld.com/society/jainevents/Pujya%20Vishuddhmati%20Mataji.htm" target="_blank" rel="noopener">“Pujya Vishuddhmati Mataji”</a>, jainworld.com.</li>
-        <li><a href="https://www.bhaskar.com/local/mp/gwalior/shivpuri/news/pandit-nirmal-jain-is-no-longer-the-one-who-awakened-the-life-of-compassion-and-vegetarianism-127375806.html" target="_blank" rel="noopener">Report on the passing of Pandit Nirmal Jain</a>, Dainik Bhaskar, 5 June 2020 (Hindi).</li>
-        <li><a href="http://pustak.org/home.php?bookid=1260" target="_blank" rel="noopener"><em>Gomatesh Gatha</em>, Niraj Jain</a>, pustak.org (archived 8 October 2013).</li>
-        <li>Niraj Jain, “Kundalpur”, <em>Anekanta</em>, April 1964, p. 43.</li>
-      </ol>
-
-      <h3 class="h3">Authority records &amp; links</h3>
-      <p class="pills">
-        <a class="chip" href="https://en.wikipedia.org/wiki/Niraj_Jain" target="_blank" rel="noopener">Wikipedia</a>
-        <a class="chip" href="https://www.wikidata.org/wiki/Q15993111" target="_blank" rel="noopener">Wikidata Q15993111</a>
-        <a class="chip" href="https://viaf.org/viaf/11259625" target="_blank" rel="noopener">VIAF 11259625</a>
-        <a class="chip" href="https://isni.org/isni/0000000024170355" target="_blank" rel="noopener">ISNI 0000 0000 2417 0355</a>
-        <a class="chip" href="https://id.loc.gov/authorities/names/n84206238" target="_blank" rel="noopener">LC n84206238</a>
-        <a class="chip" href="https://id.oclc.org/worldcat/entity/E39PBJkxPjGv3mc7tDT4xT78md" target="_blank" rel="noopener">WorldCat</a>
-      </p>
-    </div>
-  </section>
 </main>
 
-<footer>
-  <p>Content summarised from the <a href="https://en.wikipedia.org/wiki/Niraj_Jain">Wikipedia article “Niraj Jain”</a>, available under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Portrait via Wikimedia Commons. This is an unofficial tribute site.</p>
-</footer>
 
-<script src="config.js"></script>
-<script src="works.js"></script>
-<script src="app.js"></script>
+<script src="config.js?v=7"></script>
+<script src="works.js?v=7"></script>
+<script src="i18n.js?v=7"></script>
+<script src="app.js?v=7"></script>
 </body>
 </html>
