@@ -41,3 +41,47 @@ window.WORKS = [
   { id: "na-asha-na-akanksha", year: null, title: "Na Asha na Akanksha" },
   { id: "antim-patte-ki-vidai", year: null, title: "Antim Patte ki Vidai" }
 ];
+
+// Hindi titles / notes for the language toggle (t = title, n = note).
+// You can also override any title from the Google Sheet with an optional `title_hi` column.
+window.WORKS_HI = {
+  "tula-daan": { t: "तुलादान" },
+  "kundalpur": { t: "कुण्डलपुर", n: "8वाँ संस्करण; प्रथम संस्करण 1949, 11वाँ संस्करण 2000" },
+  "gomtesh-gatha": { t: "गोमटेश गाथा", n: "कन्नड़, मराठी और गुजराती में अनूदित। द्वितीय संस्करण 2004" },
+  "gomteshwar-mahotsav-darshan": { t: "गोमटेश्वर सहस्राब्दी महोत्सव दर्शन 1981", n: "गोमटेश्वर शताब्दी महोत्सव" },
+  "raksha-bandhan-katha": { t: "रक्षाबंधन कथा" },
+  "songardh-sameeksha": { t: "सोनगढ़ समीक्षा" },
+  "kyun-banate-naya-sampradaya": { t: "क्यों बनाते हैं नया सम्प्रदाय?" },
+  "ahimsa-aur-aparigrah": { t: "अहिंसा और अपरिग्रह" },
+  "shanti-dhara-smarika": { t: "शांतिधारा स्मारिका", n: "संपादित। महामस्तकाभिषेक महोत्सव 1993" },
+  "gomtesh-bahubali-jin-puja": { t: "श्री गोमटेश बाहुबली जिन पूजा" },
+  "ratnagiri-ke-bahubali": { t: "रत्नगिरि के बाहुबली" },
+  "dharmasthal-virendra-hegde": { t: "धर्मस्थल और उसके यशस्वी धर्माधिकारी श्रद्धेय वीरेन्द्र जी हेगड़े" },
+  "sant-saurabh": { t: "संत सौरभ" },
+  "samadhi-sadhna-jaganmohanlal": { t: "समाधि साधना", n: "सह-संपादित। हमारे पूज्य प्रेरणा पुरुष स्व. पं. जगन्मोहनलाल जी शास्त्री" },
+  "param-digambar-gomteshwar": { t: "परम दिगम्बर गोमटेश्वर" },
+  "ganesh-varni": { t: "गणेश वर्णी", n: "गुरुवर श्री गणेशप्रसाद वर्णी का संक्षिप्त जीवन-परिचय" },
+  "jain-monuments-khajuraho": { t: "खजुराहो के जैन स्मारक (Jain Monuments at Khajuraho)", n: "दशरथ जैन के साथ सह-लेखन। प्रथम प्रकाशन 1968; खजुराहो सहस्राब्दी वर्ष 1999 के लिए द्वितीय संस्करण" },
+  "karahta-kundalpur": { t: "कराहता कुण्डलपुर", n: "11वाँ संस्करण" },
+  "samadhi-sadhna-vishuddhmati": { t: "समाधि साधना में संलग्न पूज्य 105 श्री आर्यिका विशुद्धमती माताजी" },
+  "chandana": { t: "चंदना", n: "ISBN 81-263-0706-4" },
+  "barah-bhavna": { t: "बारह भावना", n: "ISBN 81-263-0757-9। द्वितीय संस्करण 2003" },
+  "aatm-nivedan": { t: "आत्म निवेदन" },
+  "manavata-kee-dhuri": { t: "मानवता की धुरी", n: "1990 से 2003 तक हिंदी, गुजराती और मराठी में संस्करण; माधव प्रसाद बिड़ला को दिए प्रवचनों पर आधारित" },
+  "charitra-chakravarti-shantisagar": { t: "चारित्र-चक्रवर्ती आचार्य शांतिसागर जी और भट्टारक परम्परा", n: "प्रथमाचार्य शांतिसागरजी और भट्टारक परम्परा के नाम से भी सूचीबद्ध" },
+  "jain-nagar-ke-bahubali": { t: "जैन नगर के बाहुबली", n: "द्वितीय महामस्तकाभिषेक महोत्सव, 18 से 21 मार्च 2005" },
+  "saarthsk-assi": { t: "सार्थक असि" },
+  "dharmasthala-bahubali": { t: "धर्मस्थल के बाहुबली" },
+  "vishuddhmati-mataji": { t: "पूज्य 105 श्री आर्यिका विशुद्धमती माताजी" },
+  "karman-ki-gati-nyari": { t: "कर्म की गति न्यारी" },
+  "azadi-ki-dulhan": { t: "आज़ादी की दुल्हन" },
+  "ahimsa-ke-agradoot": { t: "अहिंसा के अग्रदूत" },
+  "bhavon-ka-bhoogol": { t: "भावों का भूगोल" },
+  "chittor-darshan": { t: "चित्तौड़ दर्शन", n: "चित्तौड़ दर्शन, 1980 के रूप में भी सूचीबद्ध" },
+  "navagarh": { t: "नवागढ़" },
+  "dharmasthal": { t: "धर्मस्थल" },
+  "varni-vandana": { t: "वर्णी वंदना" },
+  "varni-vichar-vaibhav": { t: "वर्णी विचार वैभव" },
+  "na-asha-na-akanksha": { t: "न आशा न आकांक्षा" },
+  "antim-patte-ki-vidai": { t: "अंतिम पत्ते की विदाई" }
+};
