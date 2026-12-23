@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Serif+Devanagari:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=18">
 </head>
 <body>
 
@@ -42,6 +42,20 @@
       <img src="images/niraj-jain.jpg" alt="Portrait of Pandit Niraj Jain" data-i18n-alt="alt" onerror="this.parentElement.classList.add('noimg')">
       <figcaption data-i18n="cap">Late Shri Niraj Jain, Satna</figcaption>
     </figure>
+  </section>
+
+  <section class="watch">
+    <a id="ytChannel" class="ytlink" href="https://www.youtube.com/@panditnirajjainsatna" target="_blank" rel="noopener">
+      <svg class="yt" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="currentColor"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>
+      <span class="ytt"><small data-i18n="vid.ch.k">YouTube channel</small><b data-i18n="vid.ch.n">Pandit Niraj Jain Satna</b></span>
+      <span class="go" aria-hidden="true">↗</span>
+    </a>
+    <div class="car" id="carousel" hidden>
+      <button class="car-btn prev" type="button" aria-label="Previous / पिछला">‹</button>
+      <div class="car-track" id="carTrack" tabindex="0" role="region" aria-label="Latest videos"></div>
+      <button class="car-btn next" type="button" aria-label="Next / अगला">›</button>
+    </div>
+    <ul id="streams" class="streams"></ul>
   </section>
 
   <section id="life" class="wrap">
@@ -109,9 +123,10 @@
 </main>
 
 
-<script src="config.js?v=7"></script>
-<script src="works.js?v=7"></script>
-<script src="i18n.js?v=7"></script>
-<script src="app.js?v=7"></script>
+<script src="config.js?v=18"></script>
+<script src="works.js?v=18"></script>
+<script src="i18n.js?v=18"></script>
+<script src="app.js?v=18"></script>
+<script src="streams.js?v=18"></script>
 </body>
 </html>
