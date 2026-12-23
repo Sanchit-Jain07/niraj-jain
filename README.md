@@ -28,3 +28,26 @@ Add a line to `works.js` with a unique `id`, then add a row with the same `id` t
 Set `featured: true` to show it in "Popular works".
 
 Content summarised from Wikipedia (CC BY-SA 4.0).
+
+## YouTube link and streams
+- The YouTube channel link is set in `config.js` (`youtubeChannel`).
+- The stream links come from a **second tab** in your Google Sheet with the columns `title`, `link`, and optionally `title_hi` (Hindi title). Newest first = put the newest row at the top.
+  1. Add the tab, fill in rows (link must be a full `https://` URL).
+  2. File → Share → Publish to web → choose that tab → CSV → Publish.
+  3. Paste the URL into `streamsCsvUrl` in `config.js`.
+- Leave `title` blank to use the video's own YouTube title (fetched by the browser and cached). A title you type always wins.
+- Without `streamsCsvUrl`, the site reads the local `streams.csv` instead.
+
+## Latest channel videos (carousel, automatic)
+The carousel always shows the channel's newest videos, via a tiny Google Apps Script (free, in your Google account).
+1. Open your Google Sheet > **Extensions > Apps Script**. Delete the sample code and paste the contents of `apps-script/latest-videos.gs`. Save.
+2. **Deploy > New deployment > Web app**. Set *Execute as*: **Me**, *Who has access*: **Anyone**. Click **Deploy**.
+3. Google asks you to authorise the script (it needs to fetch YouTube's feed). Approve it with your own account.
+4. Copy the **Web app URL** (ends in `/exec`). Open it in a browser: you should see JSON with a list of videos.
+5. Paste it into `latestVideosUrl` in `config.js`.
+
+Notes:
+- The script asks YouTube at most every 10 minutes, so new videos show up within about 10 minutes.
+- YouTube's feed lists the channel's 15 most recent videos.
+- If you change the script code later, use **Deploy > Manage deployments > edit > New version** so the same link keeps working.
+- If the script is down or `latestVideosUrl` is empty, the site shows the saved copy in `data/latest-videos.json`.
