@@ -32,6 +32,7 @@
   }
 
   const CACHE_KEY = "nj-sheet-csv-v1";
+  window.NJ = { parseCSV, safeUrl }; // shared with streams.js
   const bust = (u) => u + (u.includes("?") ? "&" : "?") + "t=" + Date.now();
 
   // Plain GET (no custom headers) so the browser doesn't need a CORS preflight.
